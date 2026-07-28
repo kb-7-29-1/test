@@ -1,0 +1,2868 @@
+{
+  "result": {
+    "searchType": 0,
+    "outTrafficCheck": 0,
+    "busCount": 1,
+    "subwayCount": 1,
+    "subwayBusCount": 10,
+    "pointDistance": 3264,
+    "startRadius": 700,
+    "endRadius": 700,
+    "path": [
+      {
+        "pathType": 2,
+        "info": {
+          "trafficDistance": 2914.0,
+          "totalWalk": 1191,
+          "totalTime": 29,
+          "payment": 1500,
+          "busTransitCount": 1,
+          "subwayTransitCount": 0,
+          "mapObj": "1498:1:19:23",
+          "firstStartStation": "마포구청역6번출구",
+          "lastEndStation": "서대문우체국",
+          "totalStationCount": 4,
+          "busStationCount": 4,
+          "subwayStationCount": 0,
+          "totalDistance": 4105.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 12
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 692, "sectionTime": 10 },
+          {
+            "trafficType": 2,
+            "distance": 2914,
+            "sectionTime": 12,
+            "stationCount": 4,
+            "lane": [
+              {
+                "busNo": "601",
+                "type": 11,
+                "busID": 1498,
+                "busLocalBlID": "100100086",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              },
+              {
+                "busNo": "672",
+                "type": 11,
+                "busID": 1363,
+                "busLocalBlID": "100100495",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              },
+              {
+                "busNo": "606",
+                "type": 11,
+                "busID": 1738,
+                "busLocalBlID": "100100091",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              },
+              {
+                "busNo": "674",
+                "type": 11,
+                "busID": 608,
+                "busLocalBlID": "111000008",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              },
+              {
+                "busNo": "6714",
+                "type": 12,
+                "busID": 1229,
+                "busLocalBlID": "100100331",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              }
+            ],
+            "intervalTime": 12,
+            "startName": "마포구청역6번출구",
+            "startX": 126.902455,
+            "startY": 37.562414,
+            "endName": "서대문우체국",
+            "endX": 126.932016,
+            "endY": 37.561919,
+            "startID": 102386,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 4,
+            "startLocalStationID": "113000104",
+            "startArsID": "14195",
+            "endID": 103462,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 4,
+            "endLocalStationID": "112000010",
+            "endArsID": "13010",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 102386,
+                  "stationName": "마포구청역6번출구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000104",
+                  "arsID": "14195",
+                  "x": "126.902455",
+                  "y": "37.562414",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 102564,
+                  "stationName": "마포중앙도서관",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000105",
+                  "arsID": "14196",
+                  "x": "126.90676",
+                  "y": "37.563724",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 102770,
+                  "stationName": "성산2교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000107",
+                  "arsID": "14198",
+                  "x": "126.913478",
+                  "y": "37.565624",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 103244,
+                  "stationName": "연희104고지앞.궁동근린공원",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000008",
+                  "arsID": "13008",
+                  "x": "126.925161",
+                  "y": "37.566299",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 103462,
+                  "stationName": "서대문우체국",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000010",
+                  "arsID": "13010",
+                  "x": "126.932016",
+                  "y": "37.561919",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 499, "sectionTime": 7 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 4373.0,
+          "totalWalk": 613,
+          "totalTime": 34,
+          "payment": 1550,
+          "busTransitCount": 2,
+          "subwayTransitCount": 1,
+          "mapObj": "1523:1:3:15@2:2:239:240@1554:1:14:16",
+          "firstStartStation": "성원아파트",
+          "lastEndStation": "연대앞.세브란스병원",
+          "totalStationCount": 14,
+          "busStationCount": 13,
+          "subwayStationCount": 1,
+          "totalDistance": 4986.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 15
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 41, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 2425,
+            "sectionTime": 15,
+            "stationCount": 11,
+            "lane": [
+              {
+                "busNo": "마포09",
+                "type": 3,
+                "busID": 1523,
+                "busLocalBlID": "113900015",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "성원아파트",
+            "startX": 126.901511,
+            "startY": 37.556549,
+            "endName": "홍대입구역",
+            "endX": 126.923534,
+            "endY": 37.556634,
+            "startID": 102355,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 10,
+            "startLocalStationID": "113900251",
+            "startArsID": "14534",
+            "endID": 193778,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 10,
+            "endLocalStationID": "113000422",
+            "endArsID": "14015",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 102355,
+                  "stationName": "성원아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900251",
+                  "arsID": "14534",
+                  "x": "126.901511",
+                  "y": "37.556549",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 102427,
+                  "stationName": "동교초등학교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900252",
+                  "arsID": "14549",
+                  "x": "126.903057",
+                  "y": "37.55686",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 102469,
+                  "stationName": "망원동사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900253",
+                  "arsID": "14562",
+                  "x": "126.904275",
+                  "y": "37.557115",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 102533,
+                  "stationName": "망원시장",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900254",
+                  "arsID": "14572",
+                  "x": "126.906047",
+                  "y": "37.557492",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 102596,
+                  "stationName": "구)망원우체국사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900068",
+                  "arsID": "14585",
+                  "x": "126.907762",
+                  "y": "37.55785",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 102663,
+                  "stationName": "망원전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900075",
+                  "arsID": "14595",
+                  "x": "126.909905",
+                  "y": "37.55605",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 6,
+                  "stationID": 102722,
+                  "stationName": "성산초등학교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900084",
+                  "arsID": "14669",
+                  "x": "126.912409",
+                  "y": "37.554271",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 7,
+                  "stationID": 123504,
+                  "stationName": "고니빌딩",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900095",
+                  "arsID": "14714",
+                  "x": "126.914091",
+                  "y": "37.554565",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 8,
+                  "stationID": 102865,
+                  "stationName": "서교동주민센터",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900104",
+                  "arsID": "14747",
+                  "x": "126.915435",
+                  "y": "37.554785",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 9,
+                  "stationID": 123450,
+                  "stationName": "우리은행서교동지점",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900238",
+                  "arsID": "14761",
+                  "x": "126.917415",
+                  "y": "37.553253",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 10,
+                  "stationID": 193774,
+                  "stationName": "서교동",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113000423",
+                  "arsID": "14013",
+                  "x": "126.919581",
+                  "y": "37.553715",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 11,
+                  "stationID": 5009695,
+                  "stationName": "홍대입구역(가상)",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113000505",
+                  "arsID": "14096",
+                  "x": "126.921754",
+                  "y": "37.555329",
+                  "isNonStop": "Y"
+                },
+                {
+                  "index": 12,
+                  "stationID": 193778,
+                  "stationName": "홍대입구역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113000422",
+                  "arsID": "14015",
+                  "x": "126.923534",
+                  "y": "37.556634",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 60, "sectionTime": 1 },
+          {
+            "trafficType": 1,
+            "distance": 1300,
+            "sectionTime": 2,
+            "stationCount": 1,
+            "lane": [
+              {
+                "name": "수도권 2호선",
+                "subwayCode": 2,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "홍대입구",
+            "startX": 126.924016,
+            "startY": 37.557017,
+            "endName": "신촌",
+            "endX": 126.936854,
+            "endY": 37.555187,
+            "way": "신촌",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 239,
+            "endID": 240,
+            "startExitNo": "8",
+            "startExitX": 126.92411850242702,
+            "startExitY": 37.55691187698052,
+            "endExitNo": "4",
+            "endExitX": 126.93729205942542,
+            "endExitY": 37.55545446369539,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 239,
+                  "stationName": "홍대입구",
+                  "x": "126.924019",
+                  "y": "37.557016"
+                },
+                {
+                  "index": 1,
+                  "stationID": 240,
+                  "stationName": "신촌",
+                  "x": "126.936849",
+                  "y": "37.555183"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 54, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 648,
+            "sectionTime": 7,
+            "stationCount": 2,
+            "lane": [
+              {
+                "busNo": "서대문03",
+                "type": 3,
+                "busID": 1554,
+                "busLocalBlID": "112900004",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              },
+              {
+                "busNo": "서대문04",
+                "type": 3,
+                "busID": 1557,
+                "busLocalBlID": "112900011",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "신촌전철역",
+            "startX": 126.937256,
+            "startY": 37.555551,
+            "endName": "연대앞.세브란스병원",
+            "endX": 126.935547,
+            "endY": 37.560347,
+            "startID": 103693,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 10,
+            "startLocalStationID": "112900230",
+            "startArsID": "13802",
+            "endID": 123998,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 10,
+            "endLocalStationID": "112900188",
+            "endArsID": "13821",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 103693,
+                  "stationName": "신촌전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112900230",
+                  "arsID": "13802",
+                  "x": "126.937256",
+                  "y": "37.555551",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 103695,
+                  "stationName": "연세로.명물거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112000062",
+                  "arsID": "13145",
+                  "x": "126.937018",
+                  "y": "37.557945",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 123998,
+                  "stationName": "연대앞.세브란스병원",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112900188",
+                  "arsID": "13821",
+                  "x": "126.935547",
+                  "y": "37.560347",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 458, "sectionTime": 7 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 4888.0,
+          "totalWalk": 621,
+          "totalTime": 33,
+          "payment": 1550,
+          "busTransitCount": 2,
+          "subwayTransitCount": 1,
+          "mapObj": "2829964:1:24:32@2:2:238:240@1554:1:14:16",
+          "firstStartStation": "성원아파트",
+          "lastEndStation": "연대앞.세브란스병원",
+          "totalStationCount": 12,
+          "busStationCount": 10,
+          "subwayStationCount": 2,
+          "totalDistance": 5509.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 30
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 41, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 1840,
+            "sectionTime": 12,
+            "stationCount": 8,
+            "lane": [
+              {
+                "busNo": "7716",
+                "type": 12,
+                "busID": 2829964,
+                "busLocalBlID": "112000005",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              }
+            ],
+            "intervalTime": 20,
+            "startName": "성원아파트",
+            "startX": 126.901511,
+            "startY": 37.556549,
+            "endName": "합정역4번출구",
+            "endX": 126.915219,
+            "endY": 37.550188,
+            "startID": 102355,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 4,
+            "startLocalStationID": "113900251",
+            "startArsID": "14534",
+            "endID": 102820,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 4,
+            "endLocalStationID": "113000129",
+            "endArsID": "14220",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 102355,
+                  "stationName": "성원아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900251",
+                  "arsID": "14534",
+                  "x": "126.901511",
+                  "y": "37.556549",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 102469,
+                  "stationName": "망원동사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900253",
+                  "arsID": "14562",
+                  "x": "126.904275",
+                  "y": "37.557115",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 102533,
+                  "stationName": "망원시장",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900254",
+                  "arsID": "14572",
+                  "x": "126.906047",
+                  "y": "37.557492",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 102620,
+                  "stationName": "망원시장.망원동월드컵시장입구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000159",
+                  "arsID": "14250",
+                  "x": "126.908743",
+                  "y": "37.557327",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 102663,
+                  "stationName": "망원전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900075",
+                  "arsID": "14595",
+                  "x": "126.909905",
+                  "y": "37.55605",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 102695,
+                  "stationName": "기업은행서교동지점(최규하대통령가옥)",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000158",
+                  "arsID": "14249",
+                  "x": "126.911067",
+                  "y": "37.554745",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 6,
+                  "stationID": 102718,
+                  "stationName": "성산초등학교입구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000155",
+                  "arsID": "14246",
+                  "x": "126.911918",
+                  "y": "37.553005",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 7,
+                  "stationID": 102748,
+                  "stationName": "마포한강푸르지오",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000154",
+                  "arsID": "14245",
+                  "x": "126.912631",
+                  "y": "37.550704",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 8,
+                  "stationID": 102820,
+                  "stationName": "합정역4번출구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000129",
+                  "arsID": "14220",
+                  "x": "126.915219",
+                  "y": "37.550188",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 68, "sectionTime": 1 },
+          {
+            "trafficType": 1,
+            "distance": 2400,
+            "sectionTime": 4,
+            "stationCount": 2,
+            "lane": [
+              {
+                "name": "수도권 2호선",
+                "subwayCode": 2,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "합정",
+            "startX": 126.91452,
+            "startY": 37.549938,
+            "endName": "신촌",
+            "endX": 126.936854,
+            "endY": 37.555187,
+            "way": "신촌",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 238,
+            "endID": 240,
+            "startExitX": 126.91526992741414,
+            "startExitY": 37.55027688447119,
+            "endExitNo": "4",
+            "endExitX": 126.93729205942542,
+            "endExitY": 37.55545446369539,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 238,
+                  "stationName": "합정",
+                  "x": "126.914523",
+                  "y": "37.549935"
+                },
+                {
+                  "index": 1,
+                  "stationID": 239,
+                  "stationName": "홍대입구",
+                  "x": "126.924019",
+                  "y": "37.557016"
+                },
+                {
+                  "index": 2,
+                  "stationID": 240,
+                  "stationName": "신촌",
+                  "x": "126.936849",
+                  "y": "37.555183"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 54, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 648,
+            "sectionTime": 7,
+            "stationCount": 2,
+            "lane": [
+              {
+                "busNo": "서대문03",
+                "type": 3,
+                "busID": 1554,
+                "busLocalBlID": "112900004",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              },
+              {
+                "busNo": "서대문04",
+                "type": 3,
+                "busID": 1557,
+                "busLocalBlID": "112900011",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "신촌전철역",
+            "startX": 126.937256,
+            "startY": 37.555551,
+            "endName": "연대앞.세브란스병원",
+            "endX": 126.935547,
+            "endY": 37.560347,
+            "startID": 103693,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 10,
+            "startLocalStationID": "112900230",
+            "startArsID": "13802",
+            "endID": 123998,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 10,
+            "endLocalStationID": "112900188",
+            "endArsID": "13821",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 103693,
+                  "stationName": "신촌전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112900230",
+                  "arsID": "13802",
+                  "x": "126.937256",
+                  "y": "37.555551",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 103695,
+                  "stationName": "연세로.명물거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112000062",
+                  "arsID": "13145",
+                  "x": "126.937018",
+                  "y": "37.557945",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 123998,
+                  "stationName": "연대앞.세브란스병원",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112900188",
+                  "arsID": "13821",
+                  "x": "126.935547",
+                  "y": "37.560347",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 458, "sectionTime": 7 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 8160.0,
+          "totalWalk": 893,
+          "totalTime": 40,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 1,
+          "mapObj": "2829964:1:24:39@104:2:1612:1611",
+          "firstStartStation": "성원아파트",
+          "lastEndStation": "신촌",
+          "totalStationCount": 15,
+          "busStationCount": 14,
+          "subwayStationCount": 1,
+          "totalDistance": 9053.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 35
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 41, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 5460,
+            "sectionTime": 22,
+            "stationCount": 14,
+            "lane": [
+              {
+                "busNo": "7716",
+                "type": 12,
+                "busID": 2829964,
+                "busLocalBlID": "112000005",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              }
+            ],
+            "intervalTime": 20,
+            "startName": "성원아파트",
+            "startX": 126.901511,
+            "startY": 37.556549,
+            "endName": "모래내시장.가좌역",
+            "endX": 126.91395,
+            "endY": 37.569774,
+            "startID": 102355,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 4,
+            "startLocalStationID": "113900251",
+            "startArsID": "14534",
+            "endID": 102818,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 4,
+            "endLocalStationID": "112000006",
+            "endArsID": "13006",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 102355,
+                  "stationName": "성원아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900251",
+                  "arsID": "14534",
+                  "x": "126.901511",
+                  "y": "37.556549",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 102469,
+                  "stationName": "망원동사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900253",
+                  "arsID": "14562",
+                  "x": "126.904275",
+                  "y": "37.557115",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 102533,
+                  "stationName": "망원시장",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900254",
+                  "arsID": "14572",
+                  "x": "126.906047",
+                  "y": "37.557492",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 102620,
+                  "stationName": "망원시장.망원동월드컵시장입구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000159",
+                  "arsID": "14250",
+                  "x": "126.908743",
+                  "y": "37.557327",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 102663,
+                  "stationName": "망원전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113900075",
+                  "arsID": "14595",
+                  "x": "126.909905",
+                  "y": "37.55605",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 102695,
+                  "stationName": "기업은행서교동지점(최규하대통령가옥)",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000158",
+                  "arsID": "14249",
+                  "x": "126.911067",
+                  "y": "37.554745",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 6,
+                  "stationID": 102718,
+                  "stationName": "성산초등학교입구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000155",
+                  "arsID": "14246",
+                  "x": "126.911918",
+                  "y": "37.553005",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 7,
+                  "stationID": 102748,
+                  "stationName": "마포한강푸르지오",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000154",
+                  "arsID": "14245",
+                  "x": "126.912631",
+                  "y": "37.550704",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 8,
+                  "stationID": 102820,
+                  "stationName": "합정역4번출구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000129",
+                  "arsID": "14220",
+                  "x": "126.915219",
+                  "y": "37.550188",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 9,
+                  "stationID": 193774,
+                  "stationName": "서교동",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000423",
+                  "arsID": "14013",
+                  "x": "126.919581",
+                  "y": "37.553715",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 10,
+                  "stationID": 5009695,
+                  "stationName": "홍대입구역(가상)",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000505",
+                  "arsID": "14096",
+                  "x": "126.921754",
+                  "y": "37.555329",
+                  "isNonStop": "Y"
+                },
+                {
+                  "index": 11,
+                  "stationID": 193778,
+                  "stationName": "홍대입구역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000422",
+                  "arsID": "14015",
+                  "x": "126.923534",
+                  "y": "37.556634",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 12,
+                  "stationID": 103346,
+                  "stationName": "연희동대우아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000064",
+                  "arsID": "13147",
+                  "x": "126.927909",
+                  "y": "37.562585",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 13,
+                  "stationID": 103198,
+                  "stationName": "연희104고지앞.궁동근린공원",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000028",
+                  "arsID": "13111",
+                  "x": "126.925045",
+                  "y": "37.566541",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 14,
+                  "stationID": 102963,
+                  "stationName": "사천교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000026",
+                  "arsID": "13109",
+                  "x": "126.917574",
+                  "y": "37.568095",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 15,
+                  "stationID": 102818,
+                  "stationName": "모래내시장.가좌역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000006",
+                  "arsID": "13006",
+                  "x": "126.91395",
+                  "y": "37.569774",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 140, "sectionTime": 2 },
+          {
+            "trafficType": 1,
+            "distance": 2700,
+            "sectionTime": 4,
+            "stationCount": 1,
+            "lane": [
+              {
+                "name": "경의중앙선",
+                "subwayCode": 104,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 15,
+            "startName": "가좌",
+            "startX": 126.91496,
+            "startY": 37.568801,
+            "endName": "신촌",
+            "endX": 126.942369,
+            "endY": 37.559768,
+            "way": "신촌",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 1612,
+            "endID": 1611,
+            "startExitNo": "3",
+            "startExitX": 126.9144492244632,
+            "startExitY": 37.56924475177926,
+            "endExitNo": "2",
+            "endExitX": 126.94264741043365,
+            "endExitY": 37.56006723109864,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 1612,
+                  "stationName": "가좌",
+                  "x": "126.914961",
+                  "y": "37.568798"
+                },
+                {
+                  "index": 1,
+                  "stationID": 1611,
+                  "stationName": "신촌",
+                  "x": "126.942367",
+                  "y": "37.559771"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 712, "sectionTime": 11 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 7866.0,
+          "totalWalk": 771,
+          "totalTime": 39,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 2,
+          "mapObj": "1523:1:3:8@6:2:621:618@104:2:1613:1611",
+          "firstStartStation": "성원아파트",
+          "lastEndStation": "신촌",
+          "totalStationCount": 10,
+          "busStationCount": 5,
+          "subwayStationCount": 5,
+          "totalDistance": 8637.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 28
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 41, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 866,
+            "sectionTime": 9,
+            "stationCount": 5,
+            "lane": [
+              {
+                "busNo": "마포09",
+                "type": 3,
+                "busID": 1523,
+                "busLocalBlID": "113900015",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "성원아파트",
+            "startX": 126.901511,
+            "startY": 37.556549,
+            "endName": "망원전철역",
+            "endX": 126.909905,
+            "endY": 37.55605,
+            "startID": 102355,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 10,
+            "startLocalStationID": "113900251",
+            "startArsID": "14534",
+            "endID": 102663,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 10,
+            "endLocalStationID": "113900075",
+            "endArsID": "14595",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 102355,
+                  "stationName": "성원아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900251",
+                  "arsID": "14534",
+                  "x": "126.901511",
+                  "y": "37.556549",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 102427,
+                  "stationName": "동교초등학교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900252",
+                  "arsID": "14549",
+                  "x": "126.903057",
+                  "y": "37.55686",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 102469,
+                  "stationName": "망원동사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900253",
+                  "arsID": "14562",
+                  "x": "126.904275",
+                  "y": "37.557115",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 102533,
+                  "stationName": "망원시장",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900254",
+                  "arsID": "14572",
+                  "x": "126.906047",
+                  "y": "37.557492",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 102596,
+                  "stationName": "구)망원우체국사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900068",
+                  "arsID": "14585",
+                  "x": "126.907762",
+                  "y": "37.55785",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 102663,
+                  "stationName": "망원전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900075",
+                  "arsID": "14595",
+                  "x": "126.909905",
+                  "y": "37.55605",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 18, "sectionTime": 1 },
+          {
+            "trafficType": 1,
+            "distance": 2600,
+            "sectionTime": 5,
+            "stationCount": 3,
+            "lane": [
+              {
+                "name": "수도권 6호선",
+                "subwayCode": 6,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 8,
+            "startName": "망원",
+            "startX": 126.910108,
+            "startY": 37.556069,
+            "endName": "디지털미디어시티",
+            "endX": 126.901219,
+            "endY": 37.576423,
+            "way": "디지털미디어시티",
+            "wayCode": 1,
+            "door": "2-2",
+            "startID": 621,
+            "endID": 618,
+            "startExitNo": "2",
+            "startExitX": 126.91008707942404,
+            "startExitY": 37.555898875876935,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 621,
+                  "stationName": "망원",
+                  "x": "126.910105",
+                  "y": "37.556068"
+                },
+                {
+                  "index": 1,
+                  "stationID": 620,
+                  "stationName": "마포구청",
+                  "x": "126.903444",
+                  "y": "37.563406"
+                },
+                {
+                  "index": 2,
+                  "stationID": 619,
+                  "stationName": "월드컵경기장",
+                  "x": "126.899273",
+                  "y": "37.569657"
+                },
+                {
+                  "index": 3,
+                  "stationID": 618,
+                  "stationName": "디지털미디어시티",
+                  "x": "126.901217",
+                  "y": "37.576422"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 0, "sectionTime": 3 },
+          {
+            "trafficType": 1,
+            "distance": 4400,
+            "sectionTime": 6,
+            "stationCount": 2,
+            "lane": [
+              {
+                "name": "경의중앙선",
+                "subwayCode": 104,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 15,
+            "startName": "디지털미디어시티",
+            "startX": 126.900479,
+            "startY": 37.577506,
+            "endName": "신촌",
+            "endX": 126.942369,
+            "endY": 37.559768,
+            "way": "신촌",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 1613,
+            "endID": 1611,
+            "endExitNo": "2",
+            "endExitX": 126.94264741043365,
+            "endExitY": 37.56006723109864,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 1613,
+                  "stationName": "디지털미디어시티",
+                  "x": "126.900483",
+                  "y": "37.577508"
+                },
+                {
+                  "index": 1,
+                  "stationID": 1612,
+                  "stationName": "가좌",
+                  "x": "126.914961",
+                  "y": "37.568798"
+                },
+                {
+                  "index": 2,
+                  "stationID": 1611,
+                  "stationName": "신촌",
+                  "x": "126.942367",
+                  "y": "37.559771"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 712, "sectionTime": 11 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 3259.0,
+          "totalWalk": 1443,
+          "totalTime": 35,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 1,
+          "mapObj": "6:2:621:622@1279:1:32:37",
+          "firstStartStation": "망원",
+          "lastEndStation": "연희교차로",
+          "totalStationCount": 5,
+          "busStationCount": 4,
+          "subwayStationCount": 1,
+          "totalDistance": 4702.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 18
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 784, "sectionTime": 12 },
+          {
+            "trafficType": 1,
+            "distance": 800,
+            "sectionTime": 2,
+            "stationCount": 1,
+            "lane": [
+              {
+                "name": "수도권 6호선",
+                "subwayCode": 6,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 8,
+            "startName": "망원",
+            "startX": 126.910108,
+            "startY": 37.556069,
+            "endName": "합정",
+            "endX": 126.913546,
+            "endY": 37.549235,
+            "way": "합정",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 621,
+            "endID": 622,
+            "startExitNo": "2",
+            "startExitX": 126.91008707942404,
+            "startExitY": 37.555898875876935,
+            "endExitNo": "8",
+            "endExitX": 126.91286674140667,
+            "endExitY": 37.549348529873036,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 621,
+                  "stationName": "망원",
+                  "x": "126.910105",
+                  "y": "37.556068"
+                },
+                {
+                  "index": 1,
+                  "stationID": 622,
+                  "stationName": "합정",
+                  "x": "126.913542",
+                  "y": "37.549232"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 62, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 2459,
+            "sectionTime": 11,
+            "stationCount": 4,
+            "lane": [
+              {
+                "busNo": "7612",
+                "type": 12,
+                "busID": 1279,
+                "busLocalBlID": "100100346",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              }
+            ],
+            "intervalTime": 10,
+            "startName": "합정역",
+            "startX": 126.912939,
+            "startY": 37.548959,
+            "endName": "연희교차로",
+            "endX": 126.930218,
+            "endY": 37.565723,
+            "startID": 193771,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 4,
+            "startLocalStationID": "113000424",
+            "startArsID": "14011",
+            "endID": 103429,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 4,
+            "endLocalStationID": "112000065",
+            "endArsID": "13148",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 193771,
+                  "stationName": "합정역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000424",
+                  "arsID": "14011",
+                  "x": "126.912939",
+                  "y": "37.548959",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 193774,
+                  "stationName": "서교동",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000423",
+                  "arsID": "14013",
+                  "x": "126.919581",
+                  "y": "37.553715",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 5009695,
+                  "stationName": "홍대입구역(가상)",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000505",
+                  "arsID": "14096",
+                  "x": "126.921754",
+                  "y": "37.555329",
+                  "isNonStop": "Y"
+                },
+                {
+                  "index": 3,
+                  "stationID": 193778,
+                  "stationName": "홍대입구역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000422",
+                  "arsID": "14015",
+                  "x": "126.923534",
+                  "y": "37.556634",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 103346,
+                  "stationName": "연희동대우아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000064",
+                  "arsID": "13147",
+                  "x": "126.927909",
+                  "y": "37.562585",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 103429,
+                  "stationName": "연희교차로",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000065",
+                  "arsID": "13148",
+                  "x": "126.930218",
+                  "y": "37.565723",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 597, "sectionTime": 9 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 4070.0,
+          "totalWalk": 1498,
+          "totalTime": 37,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 1,
+          "mapObj": "6:2:621:620@895:1:9:13",
+          "firstStartStation": "망원",
+          "lastEndStation": "서대문우체국",
+          "totalStationCount": 5,
+          "busStationCount": 4,
+          "subwayStationCount": 1,
+          "totalDistance": 5568.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 17
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 784, "sectionTime": 12 },
+          {
+            "trafficType": 1,
+            "distance": 1000,
+            "sectionTime": 2,
+            "stationCount": 1,
+            "lane": [
+              {
+                "name": "수도권 6호선",
+                "subwayCode": 6,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 8,
+            "startName": "망원",
+            "startX": 126.910108,
+            "startY": 37.556069,
+            "endName": "마포구청",
+            "endX": 126.903448,
+            "endY": 37.563405,
+            "way": "마포구청",
+            "wayCode": 1,
+            "door": "null",
+            "startID": 621,
+            "endID": 620,
+            "startExitNo": "2",
+            "startExitX": 126.91008707942404,
+            "startExitY": 37.555898875876935,
+            "endExitNo": "8",
+            "endExitX": 126.90224044444729,
+            "endExitY": 37.564492307170546,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 621,
+                  "stationName": "망원",
+                  "x": "126.910105",
+                  "y": "37.556068"
+                },
+                {
+                  "index": 1,
+                  "stationID": 620,
+                  "stationName": "마포구청",
+                  "x": "126.903444",
+                  "y": "37.563406"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 215, "sectionTime": 3 },
+          {
+            "trafficType": 2,
+            "distance": 3070,
+            "sectionTime": 13,
+            "stationCount": 4,
+            "lane": [
+              {
+                "busNo": "710",
+                "type": 11,
+                "busID": 895,
+                "busLocalBlID": "100100110",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              }
+            ],
+            "intervalTime": 9,
+            "startName": "마포구청",
+            "startX": 126.901887,
+            "startY": 37.564896,
+            "endName": "서대문우체국",
+            "endX": 126.932016,
+            "endY": 37.561919,
+            "startID": 102363,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 4,
+            "startLocalStationID": "113000012",
+            "startArsID": "14102",
+            "endID": 103462,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 4,
+            "endLocalStationID": "112000010",
+            "endArsID": "13010",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 102363,
+                  "stationName": "마포구청",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000012",
+                  "arsID": "14102",
+                  "x": "126.901887",
+                  "y": "37.564896",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 102564,
+                  "stationName": "마포중앙도서관",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000105",
+                  "arsID": "14196",
+                  "x": "126.90676",
+                  "y": "37.563724",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 102770,
+                  "stationName": "성산2교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000107",
+                  "arsID": "14198",
+                  "x": "126.913478",
+                  "y": "37.565624",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 103244,
+                  "stationName": "연희104고지앞.궁동근린공원",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000008",
+                  "arsID": "13008",
+                  "x": "126.925161",
+                  "y": "37.566299",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 103462,
+                  "stationName": "서대문우체국",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000010",
+                  "arsID": "13010",
+                  "x": "126.932016",
+                  "y": "37.561919",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 499, "sectionTime": 7 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 5182.0,
+          "totalWalk": 1466,
+          "totalTime": 40,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 1,
+          "mapObj": "6:2:621:624@906:1:61:67",
+          "firstStartStation": "망원",
+          "lastEndStation": "연희교차로",
+          "totalStationCount": 9,
+          "busStationCount": 6,
+          "subwayStationCount": 3,
+          "totalDistance": 6648.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 15
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 784, "sectionTime": 12 },
+          {
+            "trafficType": 1,
+            "distance": 2500,
+            "sectionTime": 5,
+            "stationCount": 3,
+            "lane": [
+              {
+                "name": "수도권 6호선",
+                "subwayCode": 6,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 8,
+            "startName": "망원",
+            "startX": 126.910108,
+            "startY": 37.556069,
+            "endName": "광흥창",
+            "endX": 126.93195,
+            "endY": 37.547484,
+            "way": "광흥창",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 621,
+            "endID": 624,
+            "startExitNo": "2",
+            "startExitX": 126.91008707942404,
+            "startExitY": 37.555898875876935,
+            "endExitNo": "2",
+            "endExitX": 126.93171869139954,
+            "endExitY": 37.54775512058123,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 621,
+                  "stationName": "망원",
+                  "x": "126.910105",
+                  "y": "37.556068"
+                },
+                {
+                  "index": 1,
+                  "stationID": 622,
+                  "stationName": "합정",
+                  "x": "126.913542",
+                  "y": "37.549232"
+                },
+                {
+                  "index": 2,
+                  "stationID": 623,
+                  "stationName": "상수",
+                  "x": "126.922305",
+                  "y": "37.547766"
+                },
+                {
+                  "index": 3,
+                  "stationID": 624,
+                  "stationName": "광흥창",
+                  "x": "126.931951",
+                  "y": "37.547481"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 85, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 2682,
+            "sectionTime": 13,
+            "stationCount": 6,
+            "lane": [
+              {
+                "busNo": "163",
+                "type": 11,
+                "busID": 906,
+                "busLocalBlID": "100100032",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              }
+            ],
+            "intervalTime": 7,
+            "startName": "광흥창역.서강동주민센터",
+            "startX": 126.931882,
+            "startY": 37.548249,
+            "endName": "연희교차로",
+            "endX": 126.930218,
+            "endY": 37.565723,
+            "startID": 103505,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 4,
+            "startLocalStationID": "113000109",
+            "startArsID": "14200",
+            "endID": 103429,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 4,
+            "endLocalStationID": "112000065",
+            "endArsID": "13148",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 103505,
+                  "stationName": "광흥창역.서강동주민센터",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000109",
+                  "arsID": "14200",
+                  "x": "126.931882",
+                  "y": "37.548249",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 103529,
+                  "stationName": "창전현대홈타운",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000111",
+                  "arsID": "14202",
+                  "x": "126.932738",
+                  "y": "37.550942",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 150845,
+                  "stationName": "신촌로터리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000114",
+                  "arsID": "14205",
+                  "x": "126.935546",
+                  "y": "37.554013",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 103569,
+                  "stationName": "창서초등학교.현대백화점",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000176",
+                  "arsID": "13259",
+                  "x": "126.932973",
+                  "y": "37.556693",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 103353,
+                  "stationName": "동교동삼거리연희동방면",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000061",
+                  "arsID": "13144",
+                  "x": "126.927444",
+                  "y": "37.558688",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 103346,
+                  "stationName": "연희동대우아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000064",
+                  "arsID": "13147",
+                  "x": "126.927909",
+                  "y": "37.562585",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 6,
+                  "stationID": 103429,
+                  "stationName": "연희교차로",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000065",
+                  "arsID": "13148",
+                  "x": "126.930218",
+                  "y": "37.565723",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 597, "sectionTime": 9 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 3848.0,
+          "totalWalk": 1296,
+          "totalTime": 37,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 2,
+          "mapObj": "6:2:621:622@2:2:238:240@1554:1:14:16",
+          "firstStartStation": "망원",
+          "lastEndStation": "연대앞.세브란스병원",
+          "totalStationCount": 5,
+          "busStationCount": 2,
+          "subwayStationCount": 3,
+          "totalDistance": 5144.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 18
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 784, "sectionTime": 12 },
+          {
+            "trafficType": 1,
+            "distance": 800,
+            "sectionTime": 2,
+            "stationCount": 1,
+            "lane": [
+              {
+                "name": "수도권 6호선",
+                "subwayCode": 6,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 8,
+            "startName": "망원",
+            "startX": 126.910108,
+            "startY": 37.556069,
+            "endName": "합정",
+            "endX": 126.913546,
+            "endY": 37.549235,
+            "way": "합정",
+            "wayCode": 2,
+            "door": "6-2",
+            "startID": 621,
+            "endID": 622,
+            "startExitNo": "2",
+            "startExitX": 126.91008707942404,
+            "startExitY": 37.555898875876935,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 621,
+                  "stationName": "망원",
+                  "x": "126.910105",
+                  "y": "37.556068"
+                },
+                {
+                  "index": 1,
+                  "stationID": 622,
+                  "stationName": "합정",
+                  "x": "126.913542",
+                  "y": "37.549232"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 0, "sectionTime": 2 },
+          {
+            "trafficType": 1,
+            "distance": 2400,
+            "sectionTime": 4,
+            "stationCount": 2,
+            "lane": [
+              {
+                "name": "수도권 2호선",
+                "subwayCode": 2,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "합정",
+            "startX": 126.91452,
+            "startY": 37.549938,
+            "endName": "신촌",
+            "endX": 126.936854,
+            "endY": 37.555187,
+            "way": "신촌",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 238,
+            "endID": 240,
+            "endExitNo": "4",
+            "endExitX": 126.93729205942542,
+            "endExitY": 37.55545446369539,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 238,
+                  "stationName": "합정",
+                  "x": "126.914523",
+                  "y": "37.549935"
+                },
+                {
+                  "index": 1,
+                  "stationID": 239,
+                  "stationName": "홍대입구",
+                  "x": "126.924019",
+                  "y": "37.557016"
+                },
+                {
+                  "index": 2,
+                  "stationID": 240,
+                  "stationName": "신촌",
+                  "x": "126.936849",
+                  "y": "37.555183"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 54, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 648,
+            "sectionTime": 7,
+            "stationCount": 2,
+            "lane": [
+              {
+                "busNo": "서대문03",
+                "type": 3,
+                "busID": 1554,
+                "busLocalBlID": "112900004",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              },
+              {
+                "busNo": "서대문04",
+                "type": 3,
+                "busID": 1557,
+                "busLocalBlID": "112900011",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "신촌전철역",
+            "startX": 126.937256,
+            "startY": 37.555551,
+            "endName": "연대앞.세브란스병원",
+            "endX": 126.935547,
+            "endY": 37.560347,
+            "startID": 103693,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 10,
+            "startLocalStationID": "112900230",
+            "startArsID": "13802",
+            "endID": 123998,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 10,
+            "endLocalStationID": "112900188",
+            "endArsID": "13821",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 103693,
+                  "stationName": "신촌전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112900230",
+                  "arsID": "13802",
+                  "x": "126.937256",
+                  "y": "37.555551",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 103695,
+                  "stationName": "연세로.명물거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112000062",
+                  "arsID": "13145",
+                  "x": "126.937018",
+                  "y": "37.557945",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 123998,
+                  "stationName": "연대앞.세브란스병원",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "112900188",
+                  "arsID": "13821",
+                  "x": "126.935547",
+                  "y": "37.560347",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 458, "sectionTime": 7 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 5986.0,
+          "totalWalk": 1317,
+          "totalTime": 41,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 1,
+          "mapObj": "6:2:621:625@899:1:48:56",
+          "firstStartStation": "망원",
+          "lastEndStation": "세브란스병원",
+          "totalStationCount": 12,
+          "busStationCount": 8,
+          "subwayStationCount": 4,
+          "totalDistance": 7303.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 19
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 784, "sectionTime": 12 },
+          {
+            "trafficType": 1,
+            "distance": 3500,
+            "sectionTime": 7,
+            "stationCount": 4,
+            "lane": [
+              {
+                "name": "수도권 6호선",
+                "subwayCode": 6,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 8,
+            "startName": "망원",
+            "startX": 126.910108,
+            "startY": 37.556069,
+            "endName": "대흥",
+            "endX": 126.942472,
+            "endY": 37.547632,
+            "way": "대흥",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 621,
+            "endID": 625,
+            "startExitNo": "2",
+            "startExitX": 126.91008707942404,
+            "startExitY": 37.555898875876935,
+            "endExitNo": "2",
+            "endExitX": 126.94228730740288,
+            "endExitY": 37.547859595491204,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 621,
+                  "stationName": "망원",
+                  "x": "126.910105",
+                  "y": "37.556068"
+                },
+                {
+                  "index": 1,
+                  "stationID": 622,
+                  "stationName": "합정",
+                  "x": "126.913542",
+                  "y": "37.549232"
+                },
+                {
+                  "index": 2,
+                  "stationID": 623,
+                  "stationName": "상수",
+                  "x": "126.922305",
+                  "y": "37.547766"
+                },
+                {
+                  "index": 3,
+                  "stationID": 624,
+                  "stationName": "광흥창",
+                  "x": "126.931951",
+                  "y": "37.547481"
+                },
+                {
+                  "index": 4,
+                  "stationID": 625,
+                  "stationName": "대흥",
+                  "x": "126.942467",
+                  "y": "37.547631"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 22, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 2486,
+            "sectionTime": 13,
+            "stationCount": 8,
+            "lane": [
+              {
+                "busNo": "173",
+                "type": 11,
+                "busID": 899,
+                "busLocalBlID": "110000002",
+                "busCityCode": 1000,
+                "busProviderCode": 4
+              }
+            ],
+            "intervalTime": 11,
+            "startName": "대흥역",
+            "startX": 126.942709,
+            "startY": 37.547679,
+            "endName": "세브란스병원",
+            "endX": 126.937874,
+            "endY": 37.559845,
+            "startID": 103865,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 4,
+            "startLocalStationID": "113000084",
+            "startArsID": "14175",
+            "endID": 103715,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 4,
+            "endLocalStationID": "112000033",
+            "endArsID": "13116",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 103865,
+                  "stationName": "대흥역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000084",
+                  "arsID": "14175",
+                  "x": "126.942709",
+                  "y": "37.547679",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 103887,
+                  "stationName": "서강대후문.마포아트센터",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000199",
+                  "arsID": "14293",
+                  "x": "126.943777",
+                  "y": "37.549806",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 151561,
+                  "stationName": "대흥교회",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000120",
+                  "arsID": "14211",
+                  "x": "126.946065",
+                  "y": "37.553701",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 103949,
+                  "stationName": "이대역5번출구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "113000118",
+                  "arsID": "14209",
+                  "x": "126.946023",
+                  "y": "37.555827",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 103897,
+                  "stationName": "신촌기차역입구",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000058",
+                  "arsID": "13141",
+                  "x": "126.943927",
+                  "y": "37.556836",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 88915,
+                  "stationName": "신촌아트레온",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000433",
+                  "arsID": "13143",
+                  "x": "126.940728",
+                  "y": "37.556528",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 6,
+                  "stationID": 193754,
+                  "stationName": "연세로.문학의거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000392",
+                  "arsID": "13324",
+                  "x": "126.936986",
+                  "y": "37.556206",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 7,
+                  "stationID": 103695,
+                  "stationName": "연세로.명물거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000062",
+                  "arsID": "13145",
+                  "x": "126.937018",
+                  "y": "37.557945",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 8,
+                  "stationID": 103715,
+                  "stationName": "세브란스병원",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 4,
+                  "localStationID": "112000033",
+                  "arsID": "13116",
+                  "x": "126.937874",
+                  "y": "37.559845",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 511, "sectionTime": 8 }
+        ]
+      },
+      {
+        "pathType": 1,
+        "info": {
+          "trafficDistance": 7000.0,
+          "totalWalk": 1496,
+          "totalTime": 40,
+          "payment": 1550,
+          "busTransitCount": 0,
+          "subwayTransitCount": 2,
+          "mapObj": "6:2:621:618@104:2:1613:1611",
+          "firstStartStation": "망원",
+          "lastEndStation": "신촌",
+          "totalStationCount": 5,
+          "busStationCount": 0,
+          "subwayStationCount": 5,
+          "totalDistance": 8496.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 23
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 784, "sectionTime": 12 },
+          {
+            "trafficType": 1,
+            "distance": 2600,
+            "sectionTime": 5,
+            "stationCount": 3,
+            "lane": [
+              {
+                "name": "수도권 6호선",
+                "subwayCode": 6,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 8,
+            "startName": "망원",
+            "startX": 126.910108,
+            "startY": 37.556069,
+            "endName": "디지털미디어시티",
+            "endX": 126.901219,
+            "endY": 37.576423,
+            "way": "디지털미디어시티",
+            "wayCode": 1,
+            "door": "2-2",
+            "startID": 621,
+            "endID": 618,
+            "startExitNo": "2",
+            "startExitX": 126.91008707942404,
+            "startExitY": 37.555898875876935,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 621,
+                  "stationName": "망원",
+                  "x": "126.910105",
+                  "y": "37.556068"
+                },
+                {
+                  "index": 1,
+                  "stationID": 620,
+                  "stationName": "마포구청",
+                  "x": "126.903444",
+                  "y": "37.563406"
+                },
+                {
+                  "index": 2,
+                  "stationID": 619,
+                  "stationName": "월드컵경기장",
+                  "x": "126.899273",
+                  "y": "37.569657"
+                },
+                {
+                  "index": 3,
+                  "stationID": 618,
+                  "stationName": "디지털미디어시티",
+                  "x": "126.901217",
+                  "y": "37.576422"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 0, "sectionTime": 3 },
+          {
+            "trafficType": 1,
+            "distance": 4400,
+            "sectionTime": 6,
+            "stationCount": 2,
+            "lane": [
+              {
+                "name": "경의중앙선",
+                "subwayCode": 104,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 15,
+            "startName": "디지털미디어시티",
+            "startX": 126.900479,
+            "startY": 37.577506,
+            "endName": "신촌",
+            "endX": 126.942369,
+            "endY": 37.559768,
+            "way": "신촌",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 1613,
+            "endID": 1611,
+            "endExitNo": "2",
+            "endExitX": 126.94264741043365,
+            "endExitY": 37.56006723109864,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 1613,
+                  "stationName": "디지털미디어시티",
+                  "x": "126.900483",
+                  "y": "37.577508"
+                },
+                {
+                  "index": 1,
+                  "stationID": 1612,
+                  "stationName": "가좌",
+                  "x": "126.914961",
+                  "y": "37.568798"
+                },
+                {
+                  "index": 2,
+                  "stationID": 1611,
+                  "stationName": "신촌",
+                  "x": "126.942367",
+                  "y": "37.559771"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 712, "sectionTime": 11 }
+        ]
+      },
+      {
+        "pathType": 3,
+        "info": {
+          "trafficDistance": 7369.0,
+          "totalWalk": 891,
+          "totalTime": 44,
+          "payment": 1550,
+          "busTransitCount": 1,
+          "subwayTransitCount": 2,
+          "mapObj": "1523:1:3:16@19:2:1609:1612@104:2:1612:1611",
+          "firstStartStation": "성원아파트",
+          "lastEndStation": "신촌",
+          "totalStationCount": 14,
+          "busStationCount": 12,
+          "subwayStationCount": 2,
+          "totalDistance": 8260.0,
+          "totalWalkTime": -1,
+          "checkIntervalTime": 100,
+          "checkIntervalTimeOverYn": "N",
+          "totalIntervalTime": 35
+        },
+        "subPath": [
+          { "trafficType": 3, "distance": 41, "sectionTime": 1 },
+          {
+            "trafficType": 2,
+            "distance": 2969,
+            "sectionTime": 16,
+            "stationCount": 12,
+            "lane": [
+              {
+                "busNo": "마포09",
+                "type": 3,
+                "busID": 1523,
+                "busLocalBlID": "113900015",
+                "busCityCode": 1000,
+                "busProviderCode": 10
+              }
+            ],
+            "intervalTime": 5,
+            "startName": "성원아파트",
+            "startX": 126.901511,
+            "startY": 37.556549,
+            "endName": "동교동삼거리",
+            "endX": 126.928596,
+            "endY": 37.558032,
+            "startID": 102355,
+            "startStationCityCode": 1000,
+            "startStationProviderCode": 10,
+            "startLocalStationID": "113900251",
+            "startArsID": "14534",
+            "endID": 193780,
+            "endStationCityCode": 1000,
+            "endStationProviderCode": 10,
+            "endLocalStationID": "113000421",
+            "endArsID": "14061",
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 102355,
+                  "stationName": "성원아파트",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900251",
+                  "arsID": "14534",
+                  "x": "126.901511",
+                  "y": "37.556549",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 1,
+                  "stationID": 102427,
+                  "stationName": "동교초등학교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900252",
+                  "arsID": "14549",
+                  "x": "126.903057",
+                  "y": "37.55686",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 2,
+                  "stationID": 102469,
+                  "stationName": "망원동사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900253",
+                  "arsID": "14562",
+                  "x": "126.904275",
+                  "y": "37.557115",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 3,
+                  "stationID": 102533,
+                  "stationName": "망원시장",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900254",
+                  "arsID": "14572",
+                  "x": "126.906047",
+                  "y": "37.557492",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 4,
+                  "stationID": 102596,
+                  "stationName": "구)망원우체국사거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900068",
+                  "arsID": "14585",
+                  "x": "126.907762",
+                  "y": "37.55785",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 5,
+                  "stationID": 102663,
+                  "stationName": "망원전철역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900075",
+                  "arsID": "14595",
+                  "x": "126.909905",
+                  "y": "37.55605",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 6,
+                  "stationID": 102722,
+                  "stationName": "성산초등학교",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900084",
+                  "arsID": "14669",
+                  "x": "126.912409",
+                  "y": "37.554271",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 7,
+                  "stationID": 123504,
+                  "stationName": "고니빌딩",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900095",
+                  "arsID": "14714",
+                  "x": "126.914091",
+                  "y": "37.554565",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 8,
+                  "stationID": 102865,
+                  "stationName": "서교동주민센터",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900104",
+                  "arsID": "14747",
+                  "x": "126.915435",
+                  "y": "37.554785",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 9,
+                  "stationID": 123450,
+                  "stationName": "우리은행서교동지점",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113900238",
+                  "arsID": "14761",
+                  "x": "126.917415",
+                  "y": "37.553253",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 10,
+                  "stationID": 193774,
+                  "stationName": "서교동",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113000423",
+                  "arsID": "14013",
+                  "x": "126.919581",
+                  "y": "37.553715",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 11,
+                  "stationID": 5009695,
+                  "stationName": "홍대입구역(가상)",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113000505",
+                  "arsID": "14096",
+                  "x": "126.921754",
+                  "y": "37.555329",
+                  "isNonStop": "Y"
+                },
+                {
+                  "index": 12,
+                  "stationID": 193778,
+                  "stationName": "홍대입구역",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113000422",
+                  "arsID": "14015",
+                  "x": "126.923534",
+                  "y": "37.556634",
+                  "isNonStop": "N"
+                },
+                {
+                  "index": 13,
+                  "stationID": 193780,
+                  "stationName": "동교동삼거리",
+                  "stationCityCode": 1000,
+                  "stationProviderCode": 10,
+                  "localStationID": "113000421",
+                  "arsID": "14061",
+                  "x": "126.928596",
+                  "y": "37.558032",
+                  "isNonStop": "N"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 138, "sectionTime": 2 },
+          {
+            "trafficType": 1,
+            "distance": 1700,
+            "sectionTime": 3,
+            "stationCount": 1,
+            "lane": [
+              {
+                "name": "경의중앙선",
+                "subwayCode": 104,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 15,
+            "startName": "홍대입구",
+            "startX": 126.927546,
+            "startY": 37.557112,
+            "endName": "가좌",
+            "endX": 126.91496,
+            "endY": 37.568801,
+            "way": "가좌",
+            "wayCode": 1,
+            "door": "2-1",
+            "startID": 1609,
+            "endID": 1612,
+            "startExitNo": "5",
+            "startExitX": 126.9269930634321,
+            "startExitY": 37.55767008908183,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 1609,
+                  "stationName": "홍대입구",
+                  "x": "126.92755",
+                  "y": "37.55711"
+                },
+                {
+                  "index": 1,
+                  "stationID": 1612,
+                  "stationName": "가좌",
+                  "x": "126.914961",
+                  "y": "37.568798"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 0, "sectionTime": 4 },
+          {
+            "trafficType": 1,
+            "distance": 2700,
+            "sectionTime": 4,
+            "stationCount": 1,
+            "lane": [
+              {
+                "name": "경의중앙선",
+                "subwayCode": 104,
+                "subwayCityCode": 1000
+              }
+            ],
+            "intervalTime": 15,
+            "startName": "가좌",
+            "startX": 126.91496,
+            "startY": 37.568801,
+            "endName": "신촌",
+            "endX": 126.942369,
+            "endY": 37.559768,
+            "way": "신촌",
+            "wayCode": 2,
+            "door": "null",
+            "startID": 1612,
+            "endID": 1611,
+            "endExitNo": "2",
+            "endExitX": 126.94264741043365,
+            "endExitY": 37.56006723109864,
+            "passStopList": {
+              "stations": [
+                {
+                  "index": 0,
+                  "stationID": 1612,
+                  "stationName": "가좌",
+                  "x": "126.914961",
+                  "y": "37.568798"
+                },
+                {
+                  "index": 1,
+                  "stationID": 1611,
+                  "stationName": "신촌",
+                  "x": "126.942367",
+                  "y": "37.559771"
+                }
+              ]
+            }
+          },
+          { "trafficType": 3, "distance": 712, "sectionTime": 11 }
+        ]
+      }
+    ]
+  }
+}
